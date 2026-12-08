@@ -37,6 +37,8 @@
 | [Standard Compute](https://standardcompute.com) | $19, $39, $89, $249 / month (individual); $499, $999, $2,499 / month (teams) | Compute budget: fixed monthly budget ($20, $41, $95, $269, $549, $1,119, $2,849) drawn at model per-token rates; requests stop at the budget, no overages. Larger compute budget in the first month (e.g. $30 on Starter). $0.25 free trial compute for eligible accounts. | Anthropic, OpenAI, Google and open-weight models (GLM, Kimi, DeepSeek, Qwen), smart-routed or pinned | Stripe | [pricing](https://standardcompute.com/pricing), [budgets and limits](https://docs.standardcompute.com/budgets-and-limits) |
 | [Electron Hub](https://www.electronhub.ai) | $10, $19, $39, $69, $129, $249 / month | Periodic credits: $8 to $200 of weekly credits, refilled Sunday 21:00 UTC; higher tiers get higher rate limits. Annual billing 20% off. | 600+ models, 150+ premium (GPT, Claude, Gemini, Grok, DeepSeek) | Creem, lava.top, Ko-fi | [pricing](https://www.electronhub.ai/pricing), [subscriptions](https://docs.electronhub.ai/billing/subscriptions) |
 
+| [ShopAIPro](https://shopaipro.tech/en/codex-ai) | US$0.13 / 5 hours (listed December 8, 2026) | One-time five-hour access window, subject to usage quota and live inventory. | Codex-compatible models via a separate API key | PayPal (USD), PayOS (VND) | [Plan and stock](https://shopaipro.tech/en/product/146), [Codex CLI setup](https://shopaipro.tech/en/docs/codex-cli) |
+
 ## Open-model subscriptions
 
 | Provider | Price | Metering | Models | Source |
