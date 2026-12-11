@@ -43,6 +43,7 @@
 |---|---|---|---|---|
 | [Synthetic](https://synthetic.new) | Go $9, Standard $30, Big $90 / month | Periodic credits: weekly credit limit that regenerates 2% every 202 minutes; extra usage at API pricing. | Open-weight models (GLM, Kimi, DeepSeek, Qwen, gpt-oss and others) | [pricing](https://synthetic.new/pricing), [rate limits](https://synthetic.new/rate-limits) |
 | [OpenCode Go](https://opencode.ai/go) | Go $10, Go Plus $40 / month | Rolling windows: estimated requests per 5 hours plus a monthly dollar limit per model; usable from OpenCode or other agents. | Curated coding models (Kimi, GLM, MiniMax, DeepSeek, Qwen, GPT 6 Luna, Claude Haiku 5.5, Gemini 4 Argon and more) | [Go](https://opencode.ai/go), [docs](https://opencode.ai/docs/go/) |
+| [Nexum Router](https://dialagram.me/nexum-router) *(added by the provider)* | $25 / month; first week $5.50 | Paced requests: no hourly, 5-hour or weekly limit and no dollar cap on Qwen and Xiaomi models, with requests paced per account. Compute budget on DeepSeek V4.1 Flash: $5 of usage per day, renewed daily. | Open models: DeepSeek V4.1 Flash, Qwen 4 Max, Qwen 3.8 Max, Qwen 3.7 Max, Xiaomi Mimo 2.6 and 2.5 | [pricing](https://dialagram.me/nexum-router), [FAQ](https://dialagram.me/faq) |
 
 ## Vendor coding subscriptions
 
