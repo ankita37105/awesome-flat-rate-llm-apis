@@ -63,6 +63,7 @@ Not flat-rate, listed so you can compare like with like.
 | [Requesty](https://www.requesty.ai) | Model cost + 5%; free plan with free models at 200 requests/day | [pricing](https://www.requesty.ai/pricing) |
 | [Anthropic API](https://claude.com/pricing) | Per token, e.g. Claude Sonnet 5.5 $2 input / $10 output per MTok | [pricing](https://claude.com/pricing) |
 | [OpenAI API](https://platform.openai.com/docs/pricing) | Per token, e.g. GPT-6 Sol $2 input / $10 output per 1M tokens (≤272K context) | [pricing](https://platform.openai.com/docs/pricing) |
+| [I Code Easy](https://icodeeasy.ai/en/) | Kimi K3.1 Pro costs CNY 3 per million input tokens and CNY 14 per million output tokens. Rates vary by model. | [pricing](https://icodeeasy.ai/en/pricing/) |
 
 ## Choosing
 
